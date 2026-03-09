@@ -1,0 +1,16 @@
+# Design Patterns App — Python Dependencies
+# No third-party UI framework required for the core logic layer.
+# Only standard library is used for models, services, and patterns.
+
+# Testing
+pytest>=8.0.0
+
+# Optional — for a CLI REPL UI
+# prompt_toolkit>=3.0.0
+
+# Optional — for a web UI
+# flask>=3.0.0
+# fastapi>=0.110.0
+
+# Optional — for a rich terminal UI
+# rich>=13.0.0
